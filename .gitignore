@@ -1,0 +1,190 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+log/
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# STS (Spring Tool Suite)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ IDEA
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Spring Boot
+*.original
+
+# Application properties with sensitive data
+application-local.properties
+application-dev.properties
+application-prod.properties
+!application.properties
+!application.yml
+!application.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# H2 Database files
+*.h2.db
+*.trace.db
+*.lock.db
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# Kubernetes
+k8s-local/
+*.kubeconfig
+
+# Microservices specific
+# Service discovery temporary files
+eureka-client/cache/
+consul-data/
+
+# API Gateway logs
+gateway/logs/
+
+# Config server local repo
+config-repo/
+
+# Zipkin/Jaeger tracing
+zipkin-data/
+jaeger-data/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# JVM Heap dumps
+*.hprof
+
+# JaCoCo test coverage
+*.exec
+jacoco.xml
+
+# Sonar
+.sonar/
+
+# Test results
+test-results/
+coverage-reports/
+
+# Node modules (if using frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Spring Boot DevTools
+spring-boot-devtools.properties
+
+# Actuator sensitive endpoints data
+actuator-data/
+
+# Circuit breaker state files
+hystrix-data/
+
+# Local configuration overrides
+bootstrap-local.yml
+bootstrap-local.properties
+
+# Service mesh configs (local)
+istio-local/
+linkerd-local/
+
+# Monitoring and observability
+prometheus-data/
+grafana-data/
+
+# Message broker data
+rabbitmq-data/
+kafka-data/
+
+# Cache data
+redis-data/
+hazelcast-data/
